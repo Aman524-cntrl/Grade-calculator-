@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Software Engineering Tools and Practices
 
@@ -19,3 +20,6 @@ Visual Studio Code and JDK 17
 - Git Basics
 - Branching and Merging
 - UML Modeling
+=======
+# Grade-calculator-
+>>>>>>> second/main
